@@ -13,7 +13,7 @@ if (-not $Profile) {
     Write-Host "========================================================" -ForegroundColor Cyan
     Write-Host "   Chon moi truong Database:" -ForegroundColor White
     Write-Host "   [1] Local MySQL (localhost:3307 / 3306 - Docker / Windows)" -ForegroundColor Gray
-    Write-Host "   [2] Cloud Aiven (mysql-...aivencloud.com:23691 - Online)" -ForegroundColor Gray
+    Write-Host "   [2] Cloud Aiven (mysql-...aivencloud.com:23328 - Online)" -ForegroundColor Gray
     Write-Host "========================================================" -ForegroundColor Cyan
     $choice = Read-Host "Nhap lua chon [1 hoac 2, Enter mac dinh la 1]"
     if ($choice -eq "2") {

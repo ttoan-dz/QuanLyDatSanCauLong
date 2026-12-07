@@ -12,7 +12,7 @@ echo   HE THONG QUAN LY DAT SAN CAU LONG - BACKEND API
 echo ========================================================
 echo   Chon moi truong Database:
 echo   [1] Local MySQL (localhost:3307 / 3306 - Docker / Windows)
-echo   [2] Cloud Aiven (mysql-...aivencloud.com:23691 - Online)
+echo   [2] Cloud Aiven (mysql-...aivencloud.com:23328 - Online)
 echo ========================================================
 set /p CHOICE="Nhap lua chon [1 hoac 2, Enter mac dinh la 1]: "
 
